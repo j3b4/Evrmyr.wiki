@@ -1,1 +1,0 @@
-Ideas that prioritize accurately representing/simulating ants in a world very much like our own. Note that plenty of liberties will necessarily be taken to make the simulation "playable" but the source material for every feature in this category should be scientifically based.
